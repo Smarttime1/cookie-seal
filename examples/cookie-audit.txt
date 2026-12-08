@@ -1,0 +1,2 @@
+Set-Cookie: demo=SYNTHETIC_VALUE; Path=/; SameSite=None
+Set-Cookie: __Host-pref=SYNTHETIC_VALUE; Path=/; Secure; HttpOnly; SameSite=Lax
